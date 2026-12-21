@@ -3,6 +3,8 @@
 </p>
 
 <h1 align="center">veyra-mcp</h1>
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-zapxlabs-veyra-mcp-b80067c0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-zapxlabs-veyra-mcp-b80067c0)
+
 
 <p align="center">
   <b>Give your AI agent a wallet with a spending limit.</b><br>
